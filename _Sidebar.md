@@ -2,4 +2,8 @@
 ***
 * [Introduction](https://github.com/eventB-Soton/DevelopmentProcedures/wiki/Introduction)
 ***
-* [Related Repositories](https://github.com/eventB-Soton/DevelopmentProcedures/wiki/Related-repositories)
+* [Overview](https://github.com/eventB-Soton/DevelopmentProcedures/wiki/Overview)
+***
+* [Developer guide](https://github.com/eventB-Soton/DevelopmentProcedures/wiki/Developer-guide)
+***
+* [Related repositories](https://github.com/eventB-Soton/DevelopmentProcedures/wiki/Related-repositories)
