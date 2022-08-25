@@ -3,22 +3,24 @@ This page describes the setting up of Eclipse for Rodin plugin development. Over
 * Eclipse IDE 2022-06 (Modelling package)
 * Rodin 3.7.0 (built with Eclipse 2021-12)
 
-# Setting up the Eclipse Development Platform
-The latest version of Eclipse can be downloaded from http://www.eclipse.org/downloads/packages/. We are going to use the Modelling package. We now can install additional development plugin, e.g., XText into the newly installed Eclipse. 
-E.g. the steps for installing XText are as follow. 
+# Download and install the latest Eclipse
+The latest version of Eclipse can be downloaded from http://www.eclipse.org/downloads/packages/. We are going to use the *Modeling Tools* package. Download and follow the instructions to install Eclipse on your operating system.
 
-Launch Eclipse 
+# Install XText into Eclipse
+We now can install additional development plugins, e.g., XText into the newly installed Eclipse. The following instructions are tested for Eclipse 2022-06 Modelling.
 
-Go to Menu “Help -> Install New Software” 
+* Launch Eclipse 
 
-From the dialog, choose “Add” to add a new update site 
+* Go to Menu *Help -> Install New Software*
 
-Enter “http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/” for “Location”, “XText Update Site” for “Name”, and select “Add” 
+* From the dialog, from the dropdown list for **Work with:** select *Latest Eclipse Simultaneous Release - https://download.eclipse.org/releases/latest*.
 
-From the dialog, browse and select “XText Complete SDK”, Choose “Next” (choose the right version of XText, may not be the latest version) 
+* In the text field below, type *XText*, a list of features matching *XText* will be shown.
 
-Review the list of features then choose “Next” 
+* Select *Xtext Complete SDK* (e.g., `2.27.0v20220530-0508`), and click *Next*
 
-Accept the license agreement and choose “Finish” 
+* Review the list of features then choose *Next* from the dialog page
 
-Choose “Restart Now” to restart Eclipse. 
+* Accept the license agreement and choose *Finish* from the dialog page
+
+* Choose *Restart Now* to restart Eclipse. 
