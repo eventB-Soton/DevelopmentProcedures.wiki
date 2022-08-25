@@ -1,1 +1,1 @@
-(c) University of Southampton
+&copy; University of Southampton
