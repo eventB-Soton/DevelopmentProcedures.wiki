@@ -15,7 +15,7 @@ We now can install additional development plugins, e.g., XText into the newly in
 
 * Go to Menu *Help -> Install New Software*
 
-* From the dialog, from the dropdown list for *Work with:* select `Latest Eclipse Simultaneous Release - https://download.eclipse.org/releases/latest`.
+* From the dialog, from the dropdown list for *Work with:* select e.g., `2022-06 - https://download.eclipse.org/releases/2022-06/`.
 
 * In the text field below, type *XText*, and a list of features matching *XText* will be shown.
 
