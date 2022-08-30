@@ -10,7 +10,7 @@ To do this you should first do some 'housekeeping' as folows:
 * Update pof.xml files in the releng project to reflect the version of Eclipse and Rodin that you are targetting.
 * Also in pof.xml update the version of the feature to be a SNAPSHOT (not RELEASE)
 
-Commit these changes
+Commit and push these changes into your fork
 
 Raise a pull request from your forked development branch to the main eventB-soton git repository, 'latest' branch
 select at least one suitable reviewer to approve the changes.
