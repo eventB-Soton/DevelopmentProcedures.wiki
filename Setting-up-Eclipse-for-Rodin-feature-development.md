@@ -1,5 +1,5 @@
 # Introduction
-This page describes the setting up of Eclipse for Rodin plugin development. Overall, we are going to use the latest version of Eclipse as the development platform, while using Rodin and (possibly older) the version of Eclipse that was used to build Rodin. Currently, the following platforms are used. At the time of writing (August 2022), the following platforms are used.
+This page describes how to install and set up Eclipse for Rodin plugin development. In general, we use the latest version of Eclipse as the development platform for developing Rodin, plug-ins and the (possibly older) version of Eclipse on which Rodin is based. The Eclipse version used for the development platform must not be older than that on which Rodin is based. Currently, at the time of writing (August 2022), the following Eclipse platform versions are used.
 
 * Eclipse IDE 2022-06 (Modelling package)
 
