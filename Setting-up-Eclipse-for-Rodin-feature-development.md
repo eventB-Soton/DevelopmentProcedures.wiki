@@ -66,6 +66,8 @@ The following instructions are tested for Eclipse 2022-06 Modelling.
 
 * Choose *Restart Now* to restart Eclipse.
 
+# Set up Copyright tool template and options
+
 * Go to *Preferences*
 * Go to *Copyright Tool* (You can use `copyright` as a filter keyword).
 * Replace the *Copyright template* with the following
