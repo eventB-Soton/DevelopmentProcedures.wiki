@@ -24,7 +24,7 @@ We now can install additional development plugins, e.g.,*API Tools Execution Env
 
 * Accept the license agreement and choose *Finish* from the dialog page
 
-* Choose *Restart Now* to restart Eclipse (you can cancel this and restart after installing *XText* below.
+* Choose *Restart Now* to restart Eclipse (tip: you can skip this and do one restart after installing *XText* below).
 
 # Installing *Eclipse Releng Tools* into Eclipse
 The following instructions are tested for Eclipse 2022-06 Modelling.
@@ -45,7 +45,7 @@ The following instructions are tested for Eclipse 2022-06 Modelling.
 
 * Accept the license agreement and choose *Finish* from the dialog page
 
-* Choose *Restart Now* to restart Eclipse.
+* Choose *Restart Now* to restart Eclipse (tip: you can skip this and do one restart after installing *XText* below).
 
 # Installing *XText* into Eclipse
 The following instructions are tested for Eclipse 2022-06 Modelling.
@@ -66,7 +66,7 @@ The following instructions are tested for Eclipse 2022-06 Modelling.
 
 * Choose *Restart Now* to restart Eclipse.
 
-# Set up Copyright tool template and options
+# Setting up the Copyright tool template and options
 
 * Go to *Preferences*
 * Go to *Copyright Tool* (You can use `copyright` as a filter keyword).
