@@ -12,7 +12,7 @@ To do this you should first do some 'housekeeping' as folows:
 
 Commit and push these changes into your fork
 
-Raise a pull request from your forked development branch to the main eventB-soton git repository, 'latest' branch
+Raise a pull request from your forked development branch to the main eventB-soton git repository, 'latest' branch and
 select at least one suitable reviewer to approve the changes.
 
 
