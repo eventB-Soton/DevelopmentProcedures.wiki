@@ -7,8 +7,8 @@ To do this you should first do some 'housekeeping' as folows:
 * update the copyright property field in feature.properties
 * compute dependencies in the feature.xml.
 * update the copyright headers of all changed files (you can use the releng 'fix copyrights' tool to do this automatically from the repo)
-* Update pof.xml files in the releng project to reflect the version of Eclipse and Rodin that you are targetting.
-* Also in pof.xml update the version of the feature to be a SNAPSHOT (not RELEASE)
+* Update pom.xml files in the releng project to reflect the version of Eclipse and Rodin that you are targetting.
+* Also in pom.xml update the version of the feature to be a SNAPSHOT (not RELEASE)
 
 Commit and push these changes into your fork
 
