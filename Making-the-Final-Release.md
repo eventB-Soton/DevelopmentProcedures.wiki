@@ -1,0 +1,1 @@
+Make sure to set the Java Compiler to 11. (Otherwise, the plugins might be built without classes)
