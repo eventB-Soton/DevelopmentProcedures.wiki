@@ -20,7 +20,7 @@ We use virtual environment for developing documentation.
 - Run `mike deploy 1.0` to build the first initial version `1.0` (you can replace `1.0` with any version number).
 - Run `mike set-default 1.0` to set the default version of the `1.0` (or any version that you set above).
 - Run `mike serve` to test the first initial version by pointing your web browser to `http://localhost:8000/`. The result will look something like this.
-![Initial Page](https://github.com/eventB-Soton/DevelopmentProcedures/blob/main/docs/initial_page.png)
+![Initial Page](https://github.com/eventB-Soton/DevelopmentProcedures/blob/main/docs/initial_page.jpg)
 
 
 
