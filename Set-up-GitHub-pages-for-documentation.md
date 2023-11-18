@@ -27,6 +27,17 @@ We use virtual environment for developing documentation.
 - GitHub action will build the page and your page will be accessible after a few minutes from `<organisation/user>.github.io/<repository>`
 - Check if the pages look OK.
 
+# Update an Exiting Version/Create a New Version of the Documentation
+- Edit the `mkdocs.yml` files to update the structure navigation and details of the documentation site.
+- Add/Update the Markdown source files accordingly (for each language)
+- Test the documentation locally.
+  - Run `mike deploy <version>` to compile the documentation. Here `<version>` can be an existing version or a new version.
+  - (Optionally) Run `mike set-default <version>` to set the default version (if a new version of the documentation is created).
+  - Run `mike serve` to test the page locally by navigating your browser to `http://localhost:8000/`.
+- Publish the documentation remotely.
+  - Run `mike deploy <version> -r <remote> -b gh-pages -p`.
+  - Once GitHub finishes building the page, check the page at `<organisation/user>.github.io/<repository>` to ensure that the page is correctly displayed.
+
 
 
 
