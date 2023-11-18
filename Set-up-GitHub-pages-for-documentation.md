@@ -14,6 +14,7 @@ We use virtual environment for developing documentation.
 - Install the required package using `pip install -r venv-requirements.txt`
 
 # Initialise the documentation
+## Locally
 - Download the file [docs/mkdocs.yml](https://github.com/eventB-Soton/DevelopmentProcedures/blob/main/docs/mkdocs.yml), put it at the top-level folder of the repository.
 - Create the `docs` folder at the top-level folder of the repository.
 - Download the file [docs/index.en.md](https://github.com/eventB-Soton/DevelopmentProcedures/blob/main/docs/index.en.md), put it in the `docs` folder.
@@ -21,6 +22,10 @@ We use virtual environment for developing documentation.
 - Run `mike set-default 1.0` to set the default version of the `1.0` (or any version that you set above).
 - Run `mike serve` to test the first initial version by pointing your web browser to `http://localhost:8000/`. The result will look something like this.
 ![Initial Page](https://github.com/eventB-Soton/DevelopmentProcedures/blob/main/docs/initial_page.jpg)
+## Remotely
+- Run `mike deploy 1.0 -r <your_remote> -b gh-pages -p` where `<your_remote>` is the GitHub remote for deploying the page.
+- GitHub action will build the page and your page will be accessible after a few minutes from `<organisation/user>.github.io/<repository>`
+- Check if the pages look OK.
 
 
 
